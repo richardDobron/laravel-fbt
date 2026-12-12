@@ -3,6 +3,7 @@
         "en_US": "English",
         "de_DE": "Deutsch",
         "sk_SK": "Slovenčina",
+        "pl_PL": "Polski",
         "ru_RU": "Русский",
         "tr_TR": "Türkçe",
         "ja_JP": "日本語"
@@ -20,7 +21,8 @@
                     "sk_SK": "Máš 1 neprečítanú správu.",
                     "ru_RU": "У вас 1 непрочитанное сообщение.",
                     "ja_JP": "未読メッセージが1件あります。",
-                    "tr_TR": "1 okunmamış mesajın var."
+                    "tr_TR": "1 okunmamış mesajın var.",
+                    "pl_PL": "Masz 1 nieprzeczytaną wiadomość."
                 }
             },
             {
@@ -34,7 +36,8 @@
                     "sk_SK": "Máš 3 neprečítané správy.",
                     "ru_RU": "У вас 3 непрочитанных сообщения.",
                     "ja_JP": "未読メッセージが3件あります。",
-                    "tr_TR": "3 okunmamış mesajın var."
+                    "tr_TR": "3 okunmamış mesajın var.",
+                    "pl_PL": "Masz 3 nieprzeczytane wiadomości."
                 }
             },
             {
@@ -48,7 +51,8 @@
                     "sk_SK": "Máš 5 neprečítaných správ.",
                     "ru_RU": "У вас 5 непрочитанных сообщений.",
                     "ja_JP": "未読メッセージが5件あります。",
-                    "tr_TR": "5 okunmamış mesajın var."
+                    "tr_TR": "5 okunmamış mesajın var.",
+                    "pl_PL": "Masz 5 nieprzeczytanych wiadomości."
                 }
             },
             {
@@ -62,7 +66,23 @@
                     "sk_SK": "Máš 21 neprečítaných správ.",
                     "ru_RU": "У вас 21 непрочитанное сообщение.",
                     "ja_JP": "未読メッセージが21件あります。",
-                    "tr_TR": "21 okunmamış mesajın var."
+                    "tr_TR": "21 okunmamış mesajın var.",
+                    "pl_PL": "Masz 21 nieprzeczytanych wiadomości."
+                }
+            },
+            {
+                "label": "$count = 22",
+                "values": {
+                    "count": 22
+                },
+                "outputs": {
+                    "en_US": "You have 22 unread messages.",
+                    "de_DE": "Du hast 22 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 22 neprečítaných správ.",
+                    "pl_PL": "Masz 22 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 22 непрочитанных сообщения.",
+                    "tr_TR": "22 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが22件あります。"
                 }
             }
         ],
@@ -79,7 +99,8 @@
                     "sk_SK": "Peter s tebou zdieľal fotku.",
                     "ru_RU": "Peter поделился с вами фотографией.",
                     "ja_JP": "Peterさんが写真を共有しました。",
-                    "tr_TR": "Peter seninle bir fotoğraf paylaştı."
+                    "tr_TR": "Peter seninle bir fotoğraf paylaştı.",
+                    "pl_PL": "Peter udostępnił Ci zdjęcie."
                 }
             },
             {
@@ -94,7 +115,8 @@
                     "sk_SK": "Jana s tebou zdieľala fotku.",
                     "ru_RU": "Jana поделилась с вами фотографией.",
                     "ja_JP": "Janaさんが写真を共有しました。",
-                    "tr_TR": "Jana seninle bir fotoğraf paylaştı."
+                    "tr_TR": "Jana seninle bir fotoğraf paylaştı.",
+                    "pl_PL": "Jana udostępniła Ci zdjęcie."
                 }
             },
             {
@@ -109,7 +131,8 @@
                     "sk_SK": "Alex s tebou zdieľal(a) fotku.",
                     "ru_RU": "Alex поделился(-ась) с вами фотографией.",
                     "ja_JP": "Alexさんが写真を共有しました。",
-                    "tr_TR": "Alex seninle bir fotoğraf paylaştı."
+                    "tr_TR": "Alex seninle bir fotoğraf paylaştı.",
+                    "pl_PL": "Alex udostępnił(a) Ci zdjęcie."
                 }
             }
         ],
@@ -125,7 +148,8 @@
                     "sk_SK": "Tvoja objednávka bola odoslaná.",
                     "ru_RU": "Ваш заказ отправлен.",
                     "ja_JP": "ご注文の商品を発送しました。",
-                    "tr_TR": "Siparişin kargoya verildi."
+                    "tr_TR": "Siparişin kargoya verildi.",
+                    "pl_PL": "Twoje zamówienie zostało wysłane."
                 }
             },
             {
@@ -139,7 +163,8 @@
                     "sk_SK": "Tvoja objednávka bola doručená.",
                     "ru_RU": "Ваш заказ доставлен.",
                     "ja_JP": "ご注文の商品をお届けしました。",
-                    "tr_TR": "Siparişin teslim edildi."
+                    "tr_TR": "Siparişin teslim edildi.",
+                    "pl_PL": "Twoje zamówienie zostało dostarczone."
                 }
             },
             {
@@ -153,7 +178,8 @@
                     "sk_SK": "Tvoja objednávka bola zrušená.",
                     "ru_RU": "Ваш заказ отменён.",
                     "ja_JP": "ご注文はキャンセルされました。",
-                    "tr_TR": "Siparişin iptal edildi."
+                    "tr_TR": "Siparişin iptal edildi.",
+                    "pl_PL": "Twoje zamówienie zostało anulowane."
                 }
             }
         ],
@@ -170,7 +196,8 @@
                     "sk_SK": "Jana aktualizovala svoj profil.",
                     "ru_RU": "Jana обновила свой профиль.",
                     "ja_JP": "Janaさんがプロフィールを更新しました。",
-                    "tr_TR": "Jana profilini güncelledi."
+                    "tr_TR": "Jana profilini güncelledi.",
+                    "pl_PL": "Jana zaktualizowała swój profil."
                 }
             },
             {
@@ -185,7 +212,8 @@
                     "sk_SK": "Peter aktualizoval svoj profil.",
                     "ru_RU": "Peter обновил свой профиль.",
                     "ja_JP": "Peterさんがプロフィールを更新しました。",
-                    "tr_TR": "Peter profilini güncelledi."
+                    "tr_TR": "Peter profilini güncelledi.",
+                    "pl_PL": "Peter zaktualizował swój profil."
                 }
             },
             {
@@ -200,7 +228,400 @@
                     "sk_SK": "Alex aktualizoval(a) svoj profil.",
                     "ru_RU": "Alex обновил(а) свой профиль.",
                     "ja_JP": "Alexさんがプロフィールを更新しました。",
-                    "tr_TR": "Alex profilini güncelledi."
+                    "tr_TR": "Alex profilini güncelledi.",
+                    "pl_PL": "Alex zaktualizował(a) swój profil."
+                }
+            }
+        ],
+        "pluralRange": [
+            {
+                "label": "$count = 0",
+                "values": {
+                    "count": 0
+                },
+                "outputs": {
+                    "en_US": "You have 0 unread messages.",
+                    "de_DE": "Du hast 0 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 0 neprečítaných správ.",
+                    "pl_PL": "Masz 0 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 0 непрочитанных сообщений.",
+                    "tr_TR": "0 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが0件あります。"
+                }
+            },
+            {
+                "label": "$count = 1",
+                "values": {
+                    "count": 1
+                },
+                "outputs": {
+                    "en_US": "You have 1 unread message.",
+                    "de_DE": "Du hast 1 ungelesene Nachricht.",
+                    "sk_SK": "Máš 1 neprečítanú správu.",
+                    "pl_PL": "Masz 1 nieprzeczytaną wiadomość.",
+                    "ru_RU": "У вас 1 непрочитанное сообщение.",
+                    "tr_TR": "1 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが1件あります。"
+                }
+            },
+            {
+                "label": "$count = 2",
+                "values": {
+                    "count": 2
+                },
+                "outputs": {
+                    "en_US": "You have 2 unread messages.",
+                    "de_DE": "Du hast 2 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 2 neprečítané správy.",
+                    "pl_PL": "Masz 2 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 2 непрочитанных сообщения.",
+                    "tr_TR": "2 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが2件あります。"
+                }
+            },
+            {
+                "label": "$count = 3",
+                "values": {
+                    "count": 3
+                },
+                "outputs": {
+                    "en_US": "You have 3 unread messages.",
+                    "de_DE": "Du hast 3 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 3 neprečítané správy.",
+                    "pl_PL": "Masz 3 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 3 непрочитанных сообщения.",
+                    "tr_TR": "3 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが3件あります。"
+                }
+            },
+            {
+                "label": "$count = 4",
+                "values": {
+                    "count": 4
+                },
+                "outputs": {
+                    "en_US": "You have 4 unread messages.",
+                    "de_DE": "Du hast 4 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 4 neprečítané správy.",
+                    "pl_PL": "Masz 4 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 4 непрочитанных сообщения.",
+                    "tr_TR": "4 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが4件あります。"
+                }
+            },
+            {
+                "label": "$count = 5",
+                "values": {
+                    "count": 5
+                },
+                "outputs": {
+                    "en_US": "You have 5 unread messages.",
+                    "de_DE": "Du hast 5 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 5 neprečítaných správ.",
+                    "pl_PL": "Masz 5 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 5 непрочитанных сообщений.",
+                    "tr_TR": "5 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが5件あります。"
+                }
+            },
+            {
+                "label": "$count = 6",
+                "values": {
+                    "count": 6
+                },
+                "outputs": {
+                    "en_US": "You have 6 unread messages.",
+                    "de_DE": "Du hast 6 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 6 neprečítaných správ.",
+                    "pl_PL": "Masz 6 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 6 непрочитанных сообщений.",
+                    "tr_TR": "6 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが6件あります。"
+                }
+            },
+            {
+                "label": "$count = 7",
+                "values": {
+                    "count": 7
+                },
+                "outputs": {
+                    "en_US": "You have 7 unread messages.",
+                    "de_DE": "Du hast 7 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 7 neprečítaných správ.",
+                    "pl_PL": "Masz 7 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 7 непрочитанных сообщений.",
+                    "tr_TR": "7 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが7件あります。"
+                }
+            },
+            {
+                "label": "$count = 8",
+                "values": {
+                    "count": 8
+                },
+                "outputs": {
+                    "en_US": "You have 8 unread messages.",
+                    "de_DE": "Du hast 8 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 8 neprečítaných správ.",
+                    "pl_PL": "Masz 8 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 8 непрочитанных сообщений.",
+                    "tr_TR": "8 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが8件あります。"
+                }
+            },
+            {
+                "label": "$count = 9",
+                "values": {
+                    "count": 9
+                },
+                "outputs": {
+                    "en_US": "You have 9 unread messages.",
+                    "de_DE": "Du hast 9 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 9 neprečítaných správ.",
+                    "pl_PL": "Masz 9 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 9 непрочитанных сообщений.",
+                    "tr_TR": "9 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが9件あります。"
+                }
+            },
+            {
+                "label": "$count = 10",
+                "values": {
+                    "count": 10
+                },
+                "outputs": {
+                    "en_US": "You have 10 unread messages.",
+                    "de_DE": "Du hast 10 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 10 neprečítaných správ.",
+                    "pl_PL": "Masz 10 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 10 непрочитанных сообщений.",
+                    "tr_TR": "10 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが10件あります。"
+                }
+            },
+            {
+                "label": "$count = 11",
+                "values": {
+                    "count": 11
+                },
+                "outputs": {
+                    "en_US": "You have 11 unread messages.",
+                    "de_DE": "Du hast 11 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 11 neprečítaných správ.",
+                    "pl_PL": "Masz 11 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 11 непрочитанных сообщений.",
+                    "tr_TR": "11 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが11件あります。"
+                }
+            },
+            {
+                "label": "$count = 12",
+                "values": {
+                    "count": 12
+                },
+                "outputs": {
+                    "en_US": "You have 12 unread messages.",
+                    "de_DE": "Du hast 12 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 12 neprečítaných správ.",
+                    "pl_PL": "Masz 12 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 12 непрочитанных сообщений.",
+                    "tr_TR": "12 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが12件あります。"
+                }
+            },
+            {
+                "label": "$count = 13",
+                "values": {
+                    "count": 13
+                },
+                "outputs": {
+                    "en_US": "You have 13 unread messages.",
+                    "de_DE": "Du hast 13 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 13 neprečítaných správ.",
+                    "pl_PL": "Masz 13 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 13 непрочитанных сообщений.",
+                    "tr_TR": "13 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが13件あります。"
+                }
+            },
+            {
+                "label": "$count = 14",
+                "values": {
+                    "count": 14
+                },
+                "outputs": {
+                    "en_US": "You have 14 unread messages.",
+                    "de_DE": "Du hast 14 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 14 neprečítaných správ.",
+                    "pl_PL": "Masz 14 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 14 непрочитанных сообщений.",
+                    "tr_TR": "14 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが14件あります。"
+                }
+            },
+            {
+                "label": "$count = 15",
+                "values": {
+                    "count": 15
+                },
+                "outputs": {
+                    "en_US": "You have 15 unread messages.",
+                    "de_DE": "Du hast 15 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 15 neprečítaných správ.",
+                    "pl_PL": "Masz 15 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 15 непрочитанных сообщений.",
+                    "tr_TR": "15 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが15件あります。"
+                }
+            },
+            {
+                "label": "$count = 16",
+                "values": {
+                    "count": 16
+                },
+                "outputs": {
+                    "en_US": "You have 16 unread messages.",
+                    "de_DE": "Du hast 16 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 16 neprečítaných správ.",
+                    "pl_PL": "Masz 16 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 16 непрочитанных сообщений.",
+                    "tr_TR": "16 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが16件あります。"
+                }
+            },
+            {
+                "label": "$count = 17",
+                "values": {
+                    "count": 17
+                },
+                "outputs": {
+                    "en_US": "You have 17 unread messages.",
+                    "de_DE": "Du hast 17 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 17 neprečítaných správ.",
+                    "pl_PL": "Masz 17 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 17 непрочитанных сообщений.",
+                    "tr_TR": "17 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが17件あります。"
+                }
+            },
+            {
+                "label": "$count = 18",
+                "values": {
+                    "count": 18
+                },
+                "outputs": {
+                    "en_US": "You have 18 unread messages.",
+                    "de_DE": "Du hast 18 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 18 neprečítaných správ.",
+                    "pl_PL": "Masz 18 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 18 непрочитанных сообщений.",
+                    "tr_TR": "18 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが18件あります。"
+                }
+            },
+            {
+                "label": "$count = 19",
+                "values": {
+                    "count": 19
+                },
+                "outputs": {
+                    "en_US": "You have 19 unread messages.",
+                    "de_DE": "Du hast 19 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 19 neprečítaných správ.",
+                    "pl_PL": "Masz 19 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 19 непрочитанных сообщений.",
+                    "tr_TR": "19 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが19件あります。"
+                }
+            },
+            {
+                "label": "$count = 20",
+                "values": {
+                    "count": 20
+                },
+                "outputs": {
+                    "en_US": "You have 20 unread messages.",
+                    "de_DE": "Du hast 20 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 20 neprečítaných správ.",
+                    "pl_PL": "Masz 20 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 20 непрочитанных сообщений.",
+                    "tr_TR": "20 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが20件あります。"
+                }
+            },
+            {
+                "label": "$count = 21",
+                "values": {
+                    "count": 21
+                },
+                "outputs": {
+                    "en_US": "You have 21 unread messages.",
+                    "de_DE": "Du hast 21 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 21 neprečítaných správ.",
+                    "pl_PL": "Masz 21 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 21 непрочитанное сообщение.",
+                    "tr_TR": "21 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが21件あります。"
+                }
+            },
+            {
+                "label": "$count = 22",
+                "values": {
+                    "count": 22
+                },
+                "outputs": {
+                    "en_US": "You have 22 unread messages.",
+                    "de_DE": "Du hast 22 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 22 neprečítaných správ.",
+                    "pl_PL": "Masz 22 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 22 непрочитанных сообщения.",
+                    "tr_TR": "22 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが22件あります。"
+                }
+            },
+            {
+                "label": "$count = 23",
+                "values": {
+                    "count": 23
+                },
+                "outputs": {
+                    "en_US": "You have 23 unread messages.",
+                    "de_DE": "Du hast 23 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 23 neprečítaných správ.",
+                    "pl_PL": "Masz 23 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 23 непрочитанных сообщения.",
+                    "tr_TR": "23 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが23件あります。"
+                }
+            },
+            {
+                "label": "$count = 24",
+                "values": {
+                    "count": 24
+                },
+                "outputs": {
+                    "en_US": "You have 24 unread messages.",
+                    "de_DE": "Du hast 24 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 24 neprečítaných správ.",
+                    "pl_PL": "Masz 24 nieprzeczytane wiadomości.",
+                    "ru_RU": "У вас 24 непрочитанных сообщения.",
+                    "tr_TR": "24 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが24件あります。"
+                }
+            },
+            {
+                "label": "$count = 25",
+                "values": {
+                    "count": 25
+                },
+                "outputs": {
+                    "en_US": "You have 25 unread messages.",
+                    "de_DE": "Du hast 25 ungelesene Nachrichten.",
+                    "sk_SK": "Máš 25 neprečítaných správ.",
+                    "pl_PL": "Masz 25 nieprzeczytanych wiadomości.",
+                    "ru_RU": "У вас 25 непрочитанных сообщений.",
+                    "tr_TR": "25 okunmamış mesajın var.",
+                    "ja_JP": "未読メッセージが25件あります。"
                 }
             }
         ]
