@@ -75,7 +75,7 @@ class FbtServiceProvider extends ServiceProvider
             $this->resetViewer($event->sandbox ?? $this->app);
         });
         Event::listen(\Illuminate\Queue\Events\JobProcessing::class, function () {
-            $this->resetViewer($this->app);
+            $this->resetViewer(app());
         });
     }
 
@@ -271,8 +271,8 @@ class FbtServiceProvider extends ServiceProvider
 
         FbtConfig::listen('locale', function (string $locale) {
             if (config('fbt.locale') === 'laravel' && $locale !== 'laravel') {
-                if ($this->app->getLocale() !== $locale) {
-                    $this->app->setLocale($locale);
+                if (app()->getLocale() !== $locale) {
+                    app()->setLocale($locale);
                 }
             }
         });
@@ -285,8 +285,8 @@ class FbtServiceProvider extends ServiceProvider
 
         $this->app['events']->listen(\Illuminate\Foundation\Events\LocaleUpdated::class, function () {
             if (config('fbt.locale') === 'laravel') {
-                if (FbtConfig::get('locale') !== $this->app->getLocale()) {
-                    FbtConfig::set('locale', $this->app->getLocale());
+                if (FbtConfig::get('locale') !== app()->getLocale()) {
+                    FbtConfig::set('locale', app()->getLocale());
                 }
             }
         });

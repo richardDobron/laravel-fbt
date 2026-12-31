@@ -7,6 +7,7 @@ namespace tests\laravel;
 use fbt\FbtConfig;
 use fbt\Lib\IntlViewerContext;
 use fbt\Runtime\Shared\FbtHooks;
+use Illuminate\Container\Container;
 
 class viewerResetTest extends \tests\TestCase
 {
@@ -36,5 +37,29 @@ class viewerResetTest extends \tests\TestCase
 
         $this->assertSame(IntlViewerContext::class, FbtConfig::get('viewerContext'));
         $this->assertSame('de_DE', FbtConfig::get('locale'));
+    }
+
+    public function testLocaleIsKeptInTheApplicationOfTheOctaneRequest()
+    {
+        $this->app['config']->set('fbt.locale', 'laravel');
+        $original = $this->app->getLocale();
+
+        $sandbox = clone $this->app;
+        $sandbox->instance('config', clone $this->app['config']);
+        Container::setInstance($sandbox);
+
+        try {
+            FbtConfig::set('locale', 'de_DE');
+            $this->assertSame('de_DE', $sandbox->getLocale());
+            $this->assertSame($original, $this->app->getLocale());
+
+            $sandbox->setLocale('fi_FI');
+            $this->assertSame('fi_FI', FbtConfig::get('locale'));
+
+            $this->app['events']->dispatch(new \Illuminate\Queue\Events\JobProcessing('sync', $this->createMock(\Illuminate\Contracts\Queue\Job::class)));
+            $this->assertSame('fi_FI', FbtConfig::get('locale'));
+        } finally {
+            Container::setInstance($this->app);
+        }
     }
 }

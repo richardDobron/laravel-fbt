@@ -4,7 +4,11 @@ All notable changes to `laravel-fbt` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](http://keepachangelog.com/) principles.
 
-## Unreleased
+## v5.1.1 - 2026-12-31
+### Fixed
+- Locale was read from and set on the original application instead of the one that handles the Octane request
+
+## v5.1.0 - 2026-10-03
 ### Added
 - `fbt:list` construct of fbt 5.1 (see [Lists](docs/lists.md))
 - `fbt:generate-translations --sort-by-hash` sorts the translation entries by hash key
